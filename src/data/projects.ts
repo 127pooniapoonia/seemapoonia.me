@@ -14,8 +14,8 @@ export interface Project {
   featured?: boolean;
 }
 
-// Every product except the Partner Portal: architected and shipped v1, then led the team that took it forward
-const ARCHITECT_LEAD = 'Architect · v1 Developer · Lead';
+// Every product except the Partner Portal: built and shipped v1, then led the team that took it forward
+const ARCHITECT_LEAD = 'v1 Developer · Lead';
 
 export const projects: Project[] = [
   {

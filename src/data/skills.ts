@@ -10,7 +10,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     name: 'Backend & Cloud',
-    skills: ['Node.js', 'Express', 'AWS Lambda', 'Serverless', 'Python', 'MySQL'],
+    skills: ['Node.js', 'Express', 'AWS Lambda', 'Serverless', 'MySQL'],
   },
   {
     name: 'Quality & Observability',

@@ -21,6 +21,7 @@ export const experience: ExperienceEntry[] = [
     location: 'Hyderabad, India',
     built: [
       'Architected and rebuilt the legacy PHP Control Center admin dashboard as a React application on an atomic-design architecture, with Redux and Context for state. Code splitting, lazy loading and memoization improved speed index by 45.7%.',
+      'Led frontend security hardening with JWT authorization and Google SSO, reducing pentest vulnerabilities by 70%, and enforced secure-coding practices through code reviews.',
       'Built the main customer-facing Angular application, configurable by text, features and theme per partner, so onboarding a new partner takes configuration only (20+ partners onboarded). Implemented A/B split testing, analysed traffic and iterated for better UX, with cross-browser support and ADA compliance throughout.',
       'Implemented configurable HTML-to-PDF generation for customer quotes and invoices.',
       'Designed and built a permission-based RBAC system: admins compose custom roles from granular permissions, and every route, section, field and action is guarded on the frontend.',
@@ -28,11 +29,10 @@ export const experience: ExperienceEntry[] = [
       'Designed the architecture of and built the first release of Hubble, the React + Redux lead and operations platform: lead management, bids for home-energy projects, installer reassignment and calculation configurations.',
       'Owned the external Partner Reporting Portal end-to-end across 3 repositories, giving partners role-scoped access to embedded Amazon QuickSight and Looker Studio dashboards. Wrote the PRD and shipped it task by task with Vitest unit tests, using AI-assisted development (Claude with Playwright, Chrome DevTools and Figma MCPs).',
       'Built a full observability stack (Google Analytics, Mouseflow, Datadog, custom event tracking, cookie consent) to map user flows and find conversion drop-offs.',
-      'Established frontend security standards — JWT authorization and Google SSO — enforced through PR reviews.',
       'Delivered ADA/WCAG accessibility compliance, including complete keyboard navigation across all applications.',
     ],
     led: [
-      'Lead a cross-functional team of 7 (frontend, backend, QA) — sprint planning, LOE estimation, PR-review standards and technical feasibility assessment.',
+      'Lead a cross-functional team of 7+ (frontend, backend, QA) — sprint planning, LOE estimation, PR-review standards and technical feasibility assessment.',
       'Conduct frontend technical interviews and onboard new engineers.',
       'Defined architecture, prioritization and edge cases for backend services built with the senior backend engineer: a lead-distribution engine ranking thousands of installers, a secure PII file-processing pipeline (CRON, SFTP, AWS Lambda), and a serverless coupon microservice whose first campaign issued 20,000 coupons at a 90% redemption rate.',
       "After launching each product's first version, handed it over to the team and led its continued development as Team Lead.",
